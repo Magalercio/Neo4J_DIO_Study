@@ -1,0 +1,21 @@
+// Criar Usuários com cálculo de idade dinâmico
+CREATE (:User {name: 'João Silva', birthYear: 1998, age: date().year - 1998});
+CREATE (:User {name: 'Maria Santos', birthYear: 1994, age: date().year - 1994});
+CREATE (:User {name: 'Pedro Oliveira', birthYear: 2001, age: date().year - 2001});
+CREATE (:User {name: 'Ana Costa', birthYear: 1996, age: date().year - 1996});
+CREATE (:User {name: 'Carlos Souza', birthYear: 1991, age: date().year - 1991});
+CREATE (:User {name: 'Julia Lima', birthYear: 1999, age: date().year - 1999});
+CREATE (:User {name: 'Rafael Alves', birthYear: 1997, age: date().year - 1997});
+CREATE (:User {name: 'Camila Rocha', birthYear: 2000, age: date().year - 2000});
+CREATE (:User {name: 'Lucas Ferreira', birthYear: 1995, age: date().year - 1995});
+CREATE (:User {name: 'Beatriz Martins', birthYear: 2002, age: date().year - 2002});
+CREATE (:User {name: 'Fernando Dias', birthYear: 1993, age: date().year - 1993});
+CREATE (:User {name: 'Patricia Gomes', birthYear: 1998, age: date().year - 1998});
+CREATE (:User {name: 'Roberto Castro', birthYear: 1990, age: date().year - 1990});
+CREATE (:User {name: 'Amanda Ribeiro', birthYear: 2003, age: date().year - 2003});
+CREATE (:User {name: 'Thiago Araujo', birthYear: 1997, age: date().year - 1997});
+CREATE (:User {name: 'Gabriela Barbosa', birthYear: 1999, age: date().year - 1999});
+CREATE (:User {name: 'Bruno Cardoso', birthYear: 1992, age: date().year - 1992});
+CREATE (:User {name: 'Larissa Moura', birthYear: 2001, age: date().year - 2001});
+CREATE (:User {name: 'Rodrigo Pinto', birthYear: 1996, age: date().year - 1996});
+CREATE (:User {name: 'Vanessa Freitas', birthYear: 1998, age: date().year - 1998});
